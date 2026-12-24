@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>연말 달력 만들기</title>
+<title>달력 만들기</title>
 <meta name="claude:search" content="사진을 넣어 2026년 12월부터 2027년 12월까지의 달력을 꾸미는 사이트. 달마다 사진을 올리고, 날짜에 메모를 적고, 모양을 고르고, 달 이름과 날짜와 요일 글씨를 따로 꾸민 뒤 이미지나 PDF로 저장한다. 일러스트 카드, 탁상 포토, 리소 포스터, 한 장 연력, 다이어리 등 일곱 가지 스타일이 있다. 왼쪽에 달력 미리보기, 오른쪽에 메뉴 탭이 있고, 달마다 색이 바뀌는 배경, 하얀 고양이 그림과 그래픽 패턴. Photo calendar maker, 포토 캘린더, 달력 제작.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
@@ -58,7 +58,7 @@ main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 368px;
 #months canvas{display:block;height:62px;width:auto;margin:0 auto 4px;box-shadow:0 1px 3px rgba(30,20,40,.3)}
 #months [aria-pressed=true]{font-weight:700}#months [aria-pressed=true] canvas{outline:2.5px solid #1f1d1f;outline-offset:2px}
 </style>
-<header><h1>연말 달력 만들기</h1><div>
+<header><h1>달력 만들기</h1><div>
 <button id="undo" type="button" aria-label="되돌리기"><svg viewBox="0 0 24 24"><path d="M8 5 4 9l4 4M4 9h10a5.5 5.5 0 0 1 0 11H9"/></svg><span class="long">되돌리기</span></button>
 <button id="resetopen" type="button" aria-label="초기화"><svg viewBox="0 0 24 24"><path d="M5 7h14M10 7V4.5h4V7M7 7l.8 12.5h8.4L17 7"/></svg><span class="long">초기화</span></button>
 <button id="png" type="button" hidden><span class="long">이 달 이미지 저장</span><span class="short">이미지</span></button>
